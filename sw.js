@@ -1,5 +1,5 @@
 // Verhoog dit nummer bij elke wijziging aan het spel, dan halen apparaten de nieuwe versie op.
-const VERSIE = 'vaargeul-2';
+const VERSIE = 'vaargeul-3';
 const BESTANDEN = ['./', 'index.html', 'manifest.webmanifest', 'lib/three.min.js',
   'fonts/lilita-one-latin-400-normal.woff2', 'fonts/figtree-latin-500-normal.woff2', 'fonts/figtree-latin-700-normal.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];

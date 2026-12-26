@@ -96,7 +96,7 @@ const LV=[
 ['Witte polder',9,6,5,.62,8,6,'winter'],['Springtij',9,6,6,.66,8,7,'avond'],['Laatste haven',10,6,6,.72,9,8,'nacht']];
 const freeLv=n=>['Vrije vaart '+n,Math.min(10,6+(n>>1)),Math.min(6,5+(n>>2)),Math.min(7,2+(n>>1)),Math.min(1.1,.42+n*.035),Math.min(9,2+n),Math.min(8,n),['ochtend','middag','avond','nacht','winter'][(n-1)%5]];
 const SKY={
-ochtend:{sky:'#a5d3da',cloud:'#fff3dc',sea:'#2c8091',land:'#6fa53c',sun:'#ffdca6',si:2.1,hi:.62,tree:'#4c8a34',pos:[-6.5,5.2,2.6],haze:.12,mist:.1,exp:.74},
+ochtend:{sky:'#62bcd8',cloud:'#a4dcee',sea:'#0f7ba3',land:'#6fa53c',sun:'#ffdca6',si:2.1,hi:.62,tree:'#4c8a34',pos:[-6.5,5.2,2.6],haze:.07,mist:.08,exp:.74},
 middag:{sky:'#6fbccb',cloud:'#ffffff',sea:'#17758f',land:'#5c9a34',sun:'#fff6e4',si:2.3,hi:.68,tree:'#3f8a30',pos:[-5,8,3.4],haze:.07,mist:.06,exp:.74},
 avond:{sky:'#5b9fbd',cloud:'#a8cfdb',sea:'#17698c',land:'#7f9a3c',sun:'#ffac66',si:2.3,hi:.62,tree:'#c77a26',fern:'#7d8a32',pos:[-7.5,3.9,1.8],haze:.11,mist:.07,exp:.74,glow:4},
 nacht:{sky:'#14223f',cloud:'#3c5480',sea:'#0f2442',land:'#3d7a55',sun:'#8fb0ff',si:.85,hi:.5,tree:'#2f6b4c',pos:[-5.5,7,2.5],haze:.07,mist:.12,exp:.95,night:1},
